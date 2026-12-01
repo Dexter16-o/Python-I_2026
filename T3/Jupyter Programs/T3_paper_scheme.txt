@@ -1,0 +1,6 @@
+# T3 25 marks
+# Q1- 10 marks mcqs 
+    # 5 marks - ch7(PB) 
+    # 5 marks - ch6 & ch8 (3 PB + 2 out of PB)
+# Q2- 6 marks one program (ch-8 PB LIFO-FIFO or Word Play or Bank Account)
+# Q3- 9 marks out of PB
