@@ -1,0 +1,45 @@
+f = open("wordlist.txt")
+a1 = f.readlines()
+print(len(a1))
+l1 = []
+min = a1[0]
+max = a1[0]
+for i in a1:
+    if len(i)>len(max):
+        max = i.strip()
+    if len(i)<len(min):
+        min = i
+    if(len(i)==len(min)):
+        l1.append(i.strip())
+print(l1)
+print(max)
+l2 = []
+for i in a1:
+    l2.append(len(i.strip()))
+total = sum(l2)
+print("avg = ",total/len(a1))
+l3 = []
+count = 0
+for i in a1:
+    if not i.strip().isalpha():
+        count+=1
+        l3.append(i.strip())
+print(count)
+print(l3[:3])
+vowels = set("aeiou")
+count = 0
+l4=[]
+for i in a1:
+    word = i.strip()
+    if(vowels.issubset(word.lower())):
+            count+=1
+            l4.append(i.strip())
+print(count)
+print(l4[:5])
+l5 = []
+count1 = 0
+for i in a1:
+    if(i[::-1] in a1):
+        count1+=1
+print(count1)
+print(l5)
